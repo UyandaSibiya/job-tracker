@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #94a3b8;
+}
+
+.job-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 160px 160px;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+input,
+select,
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+input,
+select {
+  background: #1e293b;
+  color: white;
+}
+
+button {
+  background: #38bdf8;
+  color: #082f49;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.jobs h2 {
+  margin-bottom: 20px;
+}
+
+.job-card {
+  background: #1e293b;
+  padding: 20px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.job-card h3 {
+  margin: 0 0 5px;
+}
+
+.job-card p {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+}
+
+.empty {
+  color: #94a3b8;
+}
+
+@media (max-width: 700px) {
+  .job-form {
+    grid-template-columns: 1fr;
+  }
+
+  .job-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  margin: 0 0 10px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.stat-card strong {
+  font-size: 32px;
+}
+
+@media (max-width: 700px) {
+  .dashboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.job-form {
+  grid-template-columns: 1fr 1fr 150px 150px;
+}
+
+.job-form input:nth-child(5) {
+  grid-column: span 2;
+}
+
+.job-card small {
+  display: block;
+  margin-top: 10px;
+  color: #64748b;
+}
+
+.job-notes {
+  margin-top: 10px !important;
+  padding: 10px;
+  background: #020617;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #cbd5e1 !important;
+}
+
+@media (max-width: 800px) {
+  .job-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .job-form input:nth-child(5) {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 550px) {
+  .job-form {
+    grid-template-columns: 1fr;
+  }
+
+  .job-form input:nth-child(5) {
+    grid-column: span 1;
+  }
+}
