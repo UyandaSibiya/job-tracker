@@ -1,16 +1,93 @@
-# React + Vite
+# 💼 Job Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive job application tracker built with **React** and **Vite**. It helps users keep track of job applications, update application statuses, search and filter jobs, and store notes and application dates.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Add job applications
+* Track application status
+* Update application status
+* Delete applications
+* Search applications by company or job title
+* Filter applications by status
+* Dashboard with application statistics
+* Add application dates
+* Add notes to applications
+* Status badges
+* Data persistence using `localStorage`
+* Responsive design for desktop and mobile
 
-## React Compiler
+## 🛠️ Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* JavaScript
+* Vite
+* HTML
+* CSS
+* Browser `localStorage`
 
-## Expanding the ESLint configuration
+## 📦 Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/job-tracker.git
+```
+
+Navigate into the project:
+
+```bash
+cd job-tracker
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## 📊 Application Statuses
+
+The tracker currently supports:
+
+* Applied
+* Interview
+* Offer
+* Rejected
+
+## 💾 Data Storage
+
+Application data is stored in the browser using `localStorage`, allowing applications to remain available after refreshing the page.
+
+## 📱 Responsive Design
+
+The application is designed to work across desktop, tablet, and mobile screen sizes.
+
+## 🔮 Future Improvements
+
+* Edit existing applications
+* Application deadlines
+* Interview reminders
+* Sort applications by date
+* Export applications
+* User authentication
+* Cloud database
+* Deployment
+
+## 👩🏽‍💻 Author
+
+**Uyanda Sibiya**
+
+Software Engineering Graduate
+
+* GitHub: [UyandaSibiya](https://github.com/UyandaSibiya)
+* LinkedIn: [Uyanda Sibiya](https://www.linkedin.com/in/uyanda-sibiya-093676b5)
+* Portfolio: [Uyanda's Portfolio](https://uyandasibiya.github.io/Uyandas_Portfolio)
